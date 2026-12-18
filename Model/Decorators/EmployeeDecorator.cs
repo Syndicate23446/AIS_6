@@ -55,18 +55,6 @@ namespace Model.Decorators
                 throw new ArgumentNullException(nameof(employee), "Укажите сотрудника.");
             }
 
-            Employee current = employee;
-
-            while (current is EmployeeDecorator decorator)
-            {
-                if (decorator.GetType() == this.GetType())
-                {
-                    throw new InvalidOperationException("У сотрудника уже есть такая характеристика.");
-                }
-
-                current = decorator.Employee;
-            }
-
             Employee = employee;
         }
 

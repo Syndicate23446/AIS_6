@@ -1,0 +1,10 @@
+C:\Users\Crusia\Desktop\Лабы\AIS_6\AIS_6\bin\Debug\AIS_6.dll.config
+C:\Users\Crusia\Desktop\Лабы\AIS_6\AIS_6\bin\Debug\AIS_6.dll
+C:\Users\Crusia\Desktop\Лабы\AIS_6\AIS_6\bin\Debug\AIS_6.pdb
+C:\Users\Crusia\Desktop\Лабы\AIS_6\AIS_6\bin\Debug\Shared.dll
+C:\Users\Crusia\Desktop\Лабы\AIS_6\AIS_6\bin\Debug\Shared.pdb
+C:\Users\Crusia\Desktop\Лабы\AIS_6\AIS_6\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\Crusia\Desktop\Лабы\AIS_6\AIS_6\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\Crusia\Desktop\Лабы\AIS_6\AIS_6\obj\Debug\Model.csproj.Up2Date
+C:\Users\Crusia\Desktop\Лабы\AIS_6\AIS_6\obj\Debug\AIS_6.dll
+C:\Users\Crusia\Desktop\Лабы\AIS_6\AIS_6\obj\Debug\AIS_6.pdb

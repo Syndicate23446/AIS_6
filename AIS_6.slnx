@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="AIS_6/Model.csproj" Id="f607cc01-aacb-441f-8bb0-211a37e5f751" />
+  <Project Path="Model/Model.csproj" Id="f607cc01-aacb-441f-8bb0-211a37e5f751" />
   <Project Path="Presenter/Presenter.csproj" Id="b00cd71b-7f1b-487b-9e85-193d4a075576" />
   <Project Path="Shared/Shared.csproj" Id="dba7455c-dfe3-41ad-b3ac-1e7adb307aba" />
   <Project Path="View/View.csproj" Id="033fd6c9-3b87-415b-8ed6-4a7e4e034016" />

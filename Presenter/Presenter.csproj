@@ -55,7 +55,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\AIS_6\Model.csproj">
+    <ProjectReference Include="..\Model\Model.csproj">
       <Project>{f607cc01-aacb-441f-8bb0-211a37e5f751}</Project>
       <Name>Model</Name>
     </ProjectReference>

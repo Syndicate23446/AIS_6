@@ -1,0 +1,16 @@
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\bin\Debug\Presenter.exe.config
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\bin\Debug\Presenter.exe
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\bin\Debug\Presenter.pdb
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\bin\Debug\AIS_6.dll
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\bin\Debug\Shared.dll
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\bin\Debug\View.dll
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\bin\Debug\AIS_6.pdb
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\bin\Debug\AIS_6.dll.config
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\bin\Debug\Shared.pdb
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\bin\Debug\View.pdb
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\bin\Debug\View.dll.config
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\obj\Debug\Presenter.csproj.AssemblyReference.cache
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\obj\Debug\Presenter.csproj.CoreCompileInputs.cache
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\obj\Debug\Presenter.csproj.Up2Date
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\obj\Debug\Presenter.exe
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Presenter\obj\Debug\Presenter.pdb

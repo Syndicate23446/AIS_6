@@ -1,0 +1,12 @@
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\bin\Debug\View.dll.config
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\bin\Debug\View.dll
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\bin\Debug\View.pdb
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\bin\Debug\Shared.dll
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\bin\Debug\Shared.pdb
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\obj\Debug\View.csproj.AssemblyReference.cache
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\obj\Debug\View.Properties.Resources.resources
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\obj\Debug\View.csproj.GenerateResource.cache
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\obj\Debug\View.csproj.CoreCompileInputs.cache
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\obj\Debug\View.csproj.Up2Date
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\obj\Debug\View.dll
+C:\Users\Crusia\Desktop\Лабы\AIS_6\View\obj\Debug\View.pdb

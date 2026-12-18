@@ -1,0 +1,6 @@
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Shared\bin\Debug\Shared.dll
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Shared\bin\Debug\Shared.pdb
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Shared\obj\Debug\Shared.csproj.AssemblyReference.cache
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Shared\obj\Debug\Shared.csproj.CoreCompileInputs.cache
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Shared\obj\Debug\Shared.dll
+C:\Users\Crusia\Desktop\Лабы\AIS_6\Shared\obj\Debug\Shared.pdb
